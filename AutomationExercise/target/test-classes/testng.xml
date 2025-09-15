@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="AutomationForm">
+	<parameter name="browser" value="chrome"></parameter>
+	<!--<parameter name="url" value="https://automationexercise.com"></parameter>-->
+
+	<test name="NewUserSignupTestCase">
+		<parameter name="name" value="Swapneel"></parameter>
+		<parameter name="emailAddress" value="swapneel@gmail.com"></parameter>
+		<!--Enter Account Details-->
+		<parameter name="title" value="Mr"></parameter>
+		<parameter name="password" value="swapneel@123"></parameter>
+		<parameter name="day" value="8"></parameter>
+		<parameter name="month" value="November"></parameter>
+		<parameter name="year" value="2000"></parameter>
+		<parameter name="subscribe" value="true"></parameter>
+		<parameter name="receive" value="true"></parameter>
+		<parameter name="firstname" value="Swapneel"></parameter>
+		<parameter name="lastname" value="Deshpande"></parameter>
+		<parameter name="company" value="OpenAi"></parameter>
+		<parameter name="address1" value="Angkor Wat"></parameter>
+		<parameter name="address2" value="Angkor, Cambodia"></parameter>
+		<parameter name="country" value="Singapore"></parameter>
+		<parameter name="state" value="Maharastra"></parameter>
+		<parameter name="city" value="New York"></parameter>
+		<parameter name="zipcode" value="100100"></parameter>
+		<parameter name="mobile" value="9999999999"></parameter>
+		<classes>
+			<!-- First test class -->
+			<class name="tests.HomeTest" />
+			<!-- Second test class -->
+			<class name="tests.NewUserSignUpTest" />
+			<class name="tests.EnterAccountInformationTest" />
+			<class name="tests.ContinueTest"></class>
+		</classes>
+
+	</test> <!--LoginIn-->
+	<test name="LoginUserTestCase">
+		<parameter name="loginEmail" value="swapneel@gmail.com"></parameter>
+		<parameter name="loginPassword" value="swapneel@123"></parameter>
+		<classes>
+			<class name="loginTest.LoginUserTest" />
+		</classes>
+	</test>
+</suite> <!--Suite -->
